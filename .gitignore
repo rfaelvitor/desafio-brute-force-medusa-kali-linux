@@ -1,0 +1,8 @@
+# saidas geradas durante os testes
+recon-*.txt
+enum-*.txt
+*.log
+
+# sistema
+.DS_Store
+Thumbs.db
